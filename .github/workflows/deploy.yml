@@ -40,7 +40,7 @@ jobs:
                 echo "manager=pnpm" >> $GITHUB_OUTPUT
                 echo "command=install" >> $GITHUB_OUTPUT
                 echo "runner=pnpm" >> $GITHUB_OUTPUT
-                npm install -g pnpm
+                npm install -g "$(node -p 'require("./package.json").packageManager.split("+")[0]')"
                 exit 0
           elif [ -f "${{ github.workspace }}/package.json" ]; then
             echo "manager=npm" >> $GITHUB_OUTPUT
