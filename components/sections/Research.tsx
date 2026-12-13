@@ -36,7 +36,7 @@ export function Research() {
       className="relative px-5 py-20 sm:px-8 sm:py-24 md:px-12 md:py-28 lg:px-16"
     >
       <div className="mx-auto w-full max-w-5xl">
-        <SectionLabel index="02" label="research" title="Selected projects." />
+        <SectionLabel index="03" label="research" title="Selected projects." />
 
         <ol className="space-y-16 md:space-y-20">
           {projects.map((p, i) => (

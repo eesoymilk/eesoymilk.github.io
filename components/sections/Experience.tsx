@@ -29,7 +29,7 @@ export function Experience() {
       className="relative px-5 py-20 sm:px-8 sm:py-24 md:px-12 md:py-28 lg:px-16"
     >
       <div className="mx-auto w-full max-w-5xl">
-        <SectionLabel index="03" label="experience" title="Industry work." />
+        <SectionLabel index="02" label="experience" title="Industry work." />
 
         <ol className="space-y-12 md:space-y-14">
           {experiences.map((e) => (

@@ -5,7 +5,7 @@ const focusItems = [
     tag: "work",
     title: "SWE, MLOps @ FieldAI",
     detail:
-      "Kubernetes training and eval workloads, Airflow data pipelines - the plumbing that turns robot data into deployed foundation-model policies.",
+      "Production Airflow data pipelines, per-PR test environments on EKS, and CI with short-lived credentials - the plumbing behind robot data.",
     advisor: "Irvine, CA",
   },
 ];
@@ -22,18 +22,17 @@ export function Now() {
         <div className="grid gap-12 md:grid-cols-[1fr_1.4fr] md:gap-16">
           <div>
             <h2 className="text-balance text-2xl font-bold leading-tight tracking-tight md:text-3xl">
-              I make robot learning{" "}
-              <span className="text-accent">reproducible</span> - from data
-              pipelines to deployed policies.
+              I keep robot data pipelines{" "}
+              <span className="text-accent">reliable</span> - and make them easy
+              to change safely.
             </h2>
             <p className="mt-6 text-sm leading-relaxed text-muted-foreground md:text-base">
-              At FieldAI I work on the MLOps side of robot foundation models:
-              the infrastructure that{" "}
+              At FieldAI I work on MLOps:{" "}
               <em className="not-italic text-foreground">
-                trains, evaluates, and ships
+                running, testing, and securing
               </em>{" "}
-              policies to real hardware, so research ideas turn into robots that
-              behave the same way every time.
+              the pipelines that process robot data, so failures turn into fixes
+              and engineers can ship changes with confidence.
             </p>
             <p className="mt-4 text-sm leading-relaxed text-muted-foreground md:text-base">
               Before that: an MS at UCLA on VLA personalization and

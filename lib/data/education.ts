@@ -10,8 +10,7 @@ export const education: Education[] = [
     endDate: "2026-06",
     gpa: "3.88 / 4.0",
     bullets: [
-      "Graduate Teaching Assistant — Neural Networks & Deep Learning (ECE C147/C247).",
-      "Managed a 500-student course: weekly technical mentorship, discussion modules, exam design, project evaluation.",
+      "Graduate teaching assistant for Neural Networks & Deep Learning by Prof. Jonathan Kao with 500+ students.",
     ],
   },
   {

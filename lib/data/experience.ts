@@ -9,9 +9,20 @@ export const experiences: Experience[] = [
     startDate: "2026-08",
     endDate: null,
     bullets: [
-      "Building ML infrastructure for robot foundation models: Kubernetes-based training and eval workloads and Airflow data pipelines.",
+      "First-line PagerDuty responder for production robotics data pipelines (2M+ Airflow task runs per month), working with site engineers to diagnose errors and turning failures into fixes such as smarter retries with more resources and consolidated Kubernetes schedulers.",
+      "Support the Trunk merge queue rollout by replacing long-lived GitHub Actions secrets with short-lived credentials for 200k+ workflow runs per month, using dedicated IAM roles via GitHub OIDC for AWS Secrets Manager and a Lambda broker for GitHub PATs.",
+      "Enabled developers to test changes to 100+ Airflow DAGs before merging by provisioning isolated, self-hosted Airflow environments on EKS from a pull request label, with automatic graceful shutdown when they go idle or the PR merges.",
+      "Sped up warm-cache builds roughly 2× by migrating image builds from AWS Step Functions and Batch to Actions Runner Controller on EKS.",
+      "Delivered two customer-isolated mapping environments integrating robot uploads, Airflow post-processing, and dedicated S3 migration.",
     ],
-    technologies: ["Kubernetes", "Airflow", "Python", "Docker"],
+    technologies: [
+      "Airflow",
+      "Kubernetes",
+      "AWS (EKS, IAM, Lambda, S3)",
+      "GitHub Actions",
+      "Python",
+      "Docker",
+    ],
   },
   {
     id: "shin-da",
@@ -21,11 +32,9 @@ export const experiences: Experience[] = [
     startDate: "2025-04",
     endDate: "2025-09",
     bullets: [
-      "Built a Python serverless backend on AWS (Lambda, API Gateway), optimizing transaction latency by 35% to support 50+ enterprise clients in Q1.",
-      "Engineered an automated ETL data validation pipeline, which accelerated processing throughput by 40% and eliminated manual entry errors.",
-      "Led a 6-week initiative to architect and deploy a fault-tolerant automation platform, driving daily operations for 50+ staff members.",
+      "Cut financial report review time by 35% by building an internal platform with production and staging environments for CPAs.",
     ],
-    technologies: ["Python", "AWS Lambda", "API Gateway", "ETL", "PostgreSQL"],
+    technologies: ["Python", "AWS", "PostgreSQL"],
   },
   {
     id: "marker-x",
@@ -35,9 +44,7 @@ export const experiences: Experience[] = [
     startDate: "2024-03",
     endDate: "2024-08",
     bullets: [
-      "Architected a centralized PostgreSQL data lake unifying mass spectrometry and experimental datasets, replacing fragmented legacy storage.",
-      "Developed high-throughput analysis pipelines that reduced data processing latency by 90%, accelerating research iterations from days to minutes.",
-      "Scaled backend infrastructure to manage 10,000+ sensitive records with 100% data integrity, ensuring high availability for 30+ scientists.",
+      "Unified mass spectrometry, experiment data, and client tissue samples in PostgreSQL and reduced analysis pipeline latency by 90%.",
     ],
     technologies: ["PostgreSQL", "Python", "Mass Spectrometry", "Backend"],
   },
@@ -49,10 +56,9 @@ export const experiences: Experience[] = [
     startDate: "2023-07",
     endDate: "2023-12",
     bullets: [
-      "Engineered a RAG-based memory system and fine-tuned PyTorch NLP models for elder-care robots, achieving 90% intent recognition.",
-      "Deployed a multi-modal AI agent platform with LangChain and DALL·E 3, automating generative AI workflows for 200+ staff.",
-      "Designed a high-concurrency Go backend for a national-scale distributed DB, securing record exchange for Taiwan's National Health Insurance.",
+      "Built a RAG-based memory system and fine-tuned PyTorch models for elder-care robots, achieving 90% intent recognition.",
+      "Designed a high-concurrency Go backend for secure record exchange in Taiwan's National Health Insurance system.",
     ],
-    technologies: ["Go", "PyTorch", "LangChain", "RAG", "Distributed Systems"],
+    technologies: ["Go", "PyTorch", "RAG"],
   },
 ];

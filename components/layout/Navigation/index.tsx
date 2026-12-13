@@ -6,8 +6,8 @@ import { ThemeToggle } from "@/components/layout/ThemeToggle";
 
 const sections = [
   { id: "now", label: "now" },
-  { id: "research", label: "research" },
   { id: "experience", label: "experience" },
+  { id: "research", label: "research" },
   { id: "education", label: "education" },
   { id: "skills", label: "stack" },
   { id: "contact", label: "contact" },

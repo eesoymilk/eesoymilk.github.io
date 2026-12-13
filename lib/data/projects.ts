@@ -6,22 +6,11 @@ export const projects: Project[] = [
     title: "UCVLA: User-Conditioned Vision-Language-Action Models",
     shortTitle: "UCVLA",
     tagline:
-      "O(1) personalization for robot foundation models via per-user bias vectors.",
+      "Personalizing robot foundation models with per-user bias vectors.",
     bullets: [
-      "Validated per-user embedding divergence, measured by cosine similarity, by finetuning RDT-2 FM with frozen-backbone per-user bias vectors $b_u$.",
-      "Architecting $\\mathcal{O}(1)$ personalization across $\\pi_0$, RDT-2, and Diffusion Policy by injecting $b_u$ at conditioning points, outperforming $\\mathcal{O}(N)$ LoRA.",
-      "Developing zarr-to-LeRobot/WebDataset pipelines and collecting 200-trial/user data via handheld UMI hardware to scale across 8–10 participants.",
+      "Trained per-user bias vectors $b_u$ with a frozen RDT-2 backbone and measured divergence between user embeddings using cosine similarity.",
     ],
-    technologies: [
-      "VLA",
-      "RDT-2",
-      "π₀",
-      "Diffusion Policy",
-      "PyTorch",
-      "UMI",
-      "LeRobot",
-      "WebDataset",
-    ],
+    technologies: ["VLA", "RDT-2", "PyTorch"],
     status: "completed",
     startDate: "2025-11",
     endDate: "2026-06",
@@ -32,22 +21,12 @@ export const projects: Project[] = [
     id: "easyreach",
     title: "EasyReach: Adaptive Robotic Arm Assistance for Wheelchair Users",
     shortTitle: "EasyReach",
-    tagline:
-      "Prompt-driven preference extraction for accessible robot behavior without retraining.",
+    tagline: "Accessible object retrieval with a motion-tracked robot arm.",
     bullets: [
-      "Developing a prompt engineering framework that analyzes user videos to extract preferences for accessible robot behavior without retraining.",
-      "Deployed a Vicon motion-capture pipeline with <5 mm tracking precision, achieving real-world object retrieval on the physical robotic arm.",
-      "Prototyped kinematic feasibility in VR (Unity, Meta Quest 2), running 500+ reachability scenarios and reducing physical testing time by ~80%.",
+      "Deployed Vicon motion capture with under 5 mm tracking precision for object retrieval with a physical UR5e robot arm.",
+      "Ran 500+ reachability scenarios in Unity to test arm kinematics, reducing physical testing time by about 80%.",
     ],
-    technologies: [
-      "Vicon",
-      "Unity",
-      "Meta Quest 2",
-      "ROS 2",
-      "MoveIt",
-      "UR5e",
-      "VLM",
-    ],
+    technologies: ["Vicon", "Unity", "ROS 2", "MoveIt", "UR5e"],
     status: "completed",
     startDate: "2024-09",
     endDate: "2026-06",
@@ -61,9 +40,8 @@ export const projects: Project[] = [
     tagline:
       "Benchmarking visual grounding for multimodal coding agents on 50 executable CV tasks.",
     bullets: [
-      "Developed VisCoder Bench, a standardized suite of 50 executable CV tasks (Geometric, Generative, Classical) to evaluate multimodal agents.",
-      "Dockerized evaluation infrastructure on A100 GPUs, integrating 10+ CV pipelines with PSNR/mAP and VLM-Judge (87% human alignment).",
-      "Analyzed 900+ trajectories, showing visual grounding improves geometric task success by 4.3× — exposing critical gaps in LLM reasoning.",
+      "Built a Docker-based benchmark of 50 executable computer vision tasks on A100 GPUs to evaluate multimodal coding agents.",
+      "Analyzed 900+ trajectories and found that visual grounding increased success on geometric tasks by a factor of 4.3.",
     ],
     technologies: [
       "VLM",
@@ -81,13 +59,12 @@ export const projects: Project[] = [
   },
   {
     id: "usb-hid-programmer",
-    title: "Open Source USB HID Programmer for 8051 & AVR",
+    title: "Open Source High-Throughput USB HID Programmer for 8051 & AVR",
     shortTitle: "USB HID Programmer",
     tagline:
-      "Driverless cross-platform flashing toolchain shipped to 200+ embedded students.",
+      "Driverless cross-platform flashing toolchain for embedded development.",
     bullets: [
-      "Engineered a driverless USB HID firmware and custom packet protocol, optimizing flash write throughput to reduce programming time by 80%.",
-      "Deployed a cross-platform toolchain (C++/C#) adopted as production tooling for 3 undergraduate embedded systems courses (200+ students).",
+      "Built a driverless cross-platform C++ USB programmer with a C# GUI for AVR microprocessors, cutting flash programming time by 80%.",
     ],
     technologies: ["C++", "C#", "USB HID", "8051", "AVR", "Embedded"],
     status: "completed",
