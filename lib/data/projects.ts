@@ -64,7 +64,7 @@ export const projects: Project[] = [
     tagline:
       "Driverless cross-platform flashing toolchain for embedded development.",
     bullets: [
-      "Built a driverless cross-platform C++ USB programmer with a C# GUI for AVR microprocessors, cutting flash programming time by 80%.",
+      "Built a driverless cross-platform C++ USB programmer with a C# GUI for AVR microcontrollers, cutting flash programming time by 80%.",
     ],
     technologies: ["C++", "C#", "USB HID", "8051", "AVR", "Embedded"],
     status: "completed",

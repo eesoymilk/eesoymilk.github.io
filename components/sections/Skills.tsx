@@ -10,7 +10,7 @@ export function Skills() {
       <div className="mx-auto w-full max-w-5xl">
         <SectionLabel index="05" label="stack" title="What I work with." />
 
-        <div className="grid gap-10 md:grid-cols-3 md:gap-8">
+        <div className="grid gap-10 md:grid-cols-2 md:gap-12">
           {skillGroups.map((group) => (
             <div key={group.name}>
               <div className="mb-4 text-[0.7rem] uppercase tracking-[0.2em] text-accent">
